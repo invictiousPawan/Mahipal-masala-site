@@ -47,7 +47,7 @@ export default function Story() {
         <div className="relative lg:col-span-5 lg:col-start-8">
           <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] ring-1 ring-gold/40">
             <m.div style={{ scale: imgScale }} className="absolute inset-0">
-              <SafeImage src={brand.images.story} alt="A copper bowl of biryani, made with Mahipal masala" fill sizes="(min-width:1024px) 40vw, 90vw" className="object-cover" />
+              <SafeImage src={brand.images.story} alt="A copper bowl of biryani, made with Mahipal masala" fill sizes="(min-width:1024px) 40vw, 90vw" className="absolute inset-0 object-cover" />
             </m.div>
           </div>
         </div>

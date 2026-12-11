@@ -9,20 +9,20 @@ export const brand = {
     "Discover authentic spice blends and traditional pickles from Mahipal, a family business making rich aroma and flavour since 2008.",
   currency: "Rs.",
   logo: { src: "/images/brand/logo.png", width: 502, height: 221 },
-  siteUrl: "https://www.example.com", // TODO: your real domain
-  phone: "+977 00 0000 0000", // TODO
-  email: "hello@example.com", // TODO
-  address: "Your address, City, Country", // TODO
+  siteUrl: "https://www.mahipalmasala.com.np", // TODO: your real domain
+  phone: "+977-9854026956 /+977-9819603939", // TODO
+  email: "mahipalmasala@gmail.com", // TODO
+  address: "Sita chowk, Janakpur dham-1, Nepal", // TODO
   social: {
-    instagram: "https://instagram.com/yourbrand",
-    facebook: "https://facebook.com/yourbrand",
-    tiktok: "https://tiktok.com/@yourbrand",
+    instagram: "https://mahipalmasalapickle37.com/yourbrand",
+    facebook: "https://https://www.facebook.com/profile.php?id=61594378112995&__tn__=%2Cd.com/yourbrand",
+    tiktok: "https://tiktok.com/@mahipalmasala",
   },
   /** Swap these for your own photography at any time. */
   images: {
     intro: "/images/products/garam-masala.webp",
     introDetail: "/images/ingredients/cinnamon.jpg",
-    story: "/images/recipes/biryani.jpg",
+    story: "/images/brand/logos.png",
   },
   nav: [
     { label: "Home", href: "/" },
