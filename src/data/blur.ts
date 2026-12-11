@@ -1,0 +1,21 @@
+/** Tiny blur placeholders, generated from the images. Regenerate if you replace a photo. */
+export const blurMap: Record<string, string> = {
+  "/images/ingredients/black-pepper.jpg": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoIAAYAA4BaJagCdAD0jwV1mAD+7E4F0fbs6ptWdMoCkxJ+VhTR3R5t5G33DP8nSW4zS4hcAAA=",
+  "/images/ingredients/cardamom.jpg": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoIAAQAA4BaJbACdAD0gbJgAP7p9tgR4NHx9aI8iN1LTJ1VpbNl3wRK4868TWvRAAA=",
+  "/images/ingredients/cinnamon.jpg": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoIAAYAA4BaJaACdAD0VzbEwAD+3PRdQ4B7rVZUvOhW4tsa+glmB4NAuQ5Hkf8itbDcBAAA",
+  "/images/ingredients/clove.jpg": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoIAAUAA4BaJbACdLoAAxn+oQcAAP7c7RI47svSpxiSCVKr5enotsSK2H7G2WHn30DCPZSoAAA=",
+  "/images/ingredients/coriander.jpg": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoIAAYAA4BaJaACdADZkL0AAP1OEMv0BvdGrdMDbgg8lvMeMH19LfrB3VbozW0VBotAAAAA",
+  "/images/ingredients/cumin.jpg": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoIAAYAA4BaJZgCdADyggmgAAD7IUjI/IZd2UqAemt2CJ89IRlD3Nzqbz66+1gXeBJWrMIAAAA=",
+  "/images/ingredients/red-chili.jpg": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoIAAYAA4BaJbACdADze7hYAP7atMKnzsUKxtdEO/fJZCa3FPhRe4NXO+B+pfc/bpcPuNbQJJyNLAAA",
+  "/images/ingredients/turmeric.jpg": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoIAAYAA4BaJbACdEf/gbgI+UtAAPPHsjiMN9IWdfEpLfdU3qLoj7O/cv8znIlUckye7RP2EnY0FaKAAAA=",
+  "/images/products/mixed-pickle-4-5kg.webp": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoFAAgAA4BaJaACdAEO4dPKxwAA/sinTB6zFqk3j4z7XTx0sGVkJDQdXj68cGahzx/kAAAA",
+  "/images/recipes/biryani.jpg": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoIAAUAA4BaJbACdAEOuwSAAPhCoPKFBEPwgdA2LIssL3b8tG0SgXl8Z45JOYDQgAA=",
+  "/images/recipes/fish-curry.jpg": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAgCdASoIAAQAA4BaJagCdLoAArlK5/cAAN+0Yq97e5SHKFyvr9PW+5GLv21w29YAAA==",
+  "/images/recipes/fruit-chaat.jpg": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoIAAQAA4BaJbACdAD0gbSgAP6TwnlxR7qiftw2xFdPzi1Ij0uknGrQZSVq28YAAAA=",
+  "/images/recipes/jaljeera.jpg": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoFAAgAA4BaJbACdAD0eagAAP7XcAzhs5GowPtPEYfoDgD32pQR/8inTfyUDL5DHE+lXq8rgAA=",
+  "/images/recipes/momo.jpg": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoIAAYAA4BaJbACdLoAArd5fNAAAP5VhYtp1Pe15AX4z4MgtLt2N7nq5nNv0KfZw4PepGCujAAAAA==",
+  "/images/recipes/mutton-curry.jpg": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoIAAQAA4BaJYgCdAD0gbVuAP7c+hUcWFKJKckqbZoqK0rj6inWDLbYIAA=",
+  "/images/recipes/paneer-curry.jpg": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoIAAUAA4BaJZgCdAEOJM67AAD+eRmydri2EnI3sr4PIhcMduIDcNXi4HZWm+F4ehOBhgAA",
+  "/images/recipes/pani-puri.jpg": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoIAAcAA4BaJbACdAD0Zj5ySgAA/sjxU49T0VPIZav9S9LF0kj0IEcSVdH+3LBCTeLk6VPuGRv19p8fzPNhgAAA",
+  "/images/recipes/pickle.jpg": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoIAAUAA4BaJaACdAD0lcHhIADeRVMGF0lXqxFWac0pMAYP3jCEHaWzjoy/JziVFdZ2JAAA",
+};
