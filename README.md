@@ -39,3 +39,4 @@ those posters. Replace them with dedicated photography (same file names) when av
 Each variety is one product; list every pack size in `prices` (e.g. `{ "400g": 175, "1kg": 300, "5kg": 1275 }`). The product list builds its price columns
 from the sizes used in each category, so spices show 25g/50g/100g and pickles show 400g/1kg/5kg with no code changes.
 Ingredient text on pickle products includes the pack's preservative declaration; keep it when you edit.
+# Mahipal-masala-site
